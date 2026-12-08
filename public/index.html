@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Live Query Filter System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Live Query Filter System</h1>
+        <p>Search and explore learning resources</p>
+    </header>
+
+    <main>
+        <section class="search-section">
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search learning resources..."
+            >
+        </section>
+
+        <section class="filter-section">
+            <h2>Filter by Category</h2>
+            <div id="categoryFilters"></div>
+        </section>
+
+        <section class="results-section">
+            <h2>Learning Resources</h2>
+            <p id="statusMessage"></p>
+            <div id="resultsGrid" class="results-grid"></div>
+        </section>
+
+        <section class="pagination">
+            <button id="prevButton" disabled>Previous</button>
+            <span id="pageInfo">Page 1</span>
+            <button id="nextButton">Next</button>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
